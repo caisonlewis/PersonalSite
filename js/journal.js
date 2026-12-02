@@ -68,11 +68,17 @@ const may_2_26 = new JournalEntry(
     "1. Pokemon Emerald<br>2. TES IV: Oblivion<br>3. Borderlands 2<br>4. Grand Theft Auto IV<br>5. Minecraft<br>6. Stardew Valley<br>7. Fallout 3<br>8. Astro Bot <br> 9. Red Dead Redeption II <br> 10. Star Wars Battlefront II (2005) <br> 11. LEGO Star Wars The Complete Saga <br> <br>Keep in mind these are in no particular order and I am sure to add more as they come to mind"
 );
 
+const dec_2_26 = new JournalEntry(
+    "I'm done.",
+    "12/02/2026",
+    "Im tired of being a loser. sitting around, cant hold a job, drinking, smoking, playing video games, and just wasting my life away. I have no friends, no social life, and no motivation to do anything. I am a loser and I am done with it. I am going to change my life and become a better person. I have a new job starting next week that I CAN make into a lasting career. Its time to wake up and do my best for my kids and myself, being high or drunk all the time isnt even fun. Im genuinely sick of it. <br> <br> I am done being a loser TODAY, mark my words."
+);
+
 
 
 
 // Array of entries
-const entries = [may_2_26,oct_23_25,july_13_25,june_13_25, may_31_25, mar_18_25, feb_19_25, feb_13_25];
+const entries = [dec_2_26, may_2_26, oct_23_25, july_13_25, june_13_25, may_31_25, mar_18_25, feb_19_25, feb_13_25];
 
 
 
